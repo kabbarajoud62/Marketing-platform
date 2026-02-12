@@ -1,0 +1,84 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^5.14.11",
+    "@mui/material": "^5.14.11",
+    "@mui/styled-engine-sc": "^5.14.11",
+    "@sendgrid/mail": "^8.1.6",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.13.2",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.1",
+    "bootstrap": "^4.1.3",
+    "cloudinary": "^2.8.0",
+    "concurrently": "^9.2.1",
+    "cookie-parser": "^1.4.7",
+    "crypto": "^1.0.1",
+    "custom-react-inner-image-zoom": "^3.0.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "fawn": "^2.1.5",
+    "firebase": "^10.11.1",
+    "fs": "^0.0.1-security",
+    "https": "^1.0.0",
+    "jimp": "^1.6.0",
+    "jsonwebtoken": "^9.0.2",
+    "lodash": "^4.17.21",
+    "mongoose": "^8.20.1",
+    "mongoose-url-slugs": "^0.1.4",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.10",
+    "nodemon": "^3.1.11",
+    "path": "^0.12.7",
+    "paytmchecksum": "^1.5.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-image-zoom": "^1.3.1",
+    "react-inner-image-zoom": "^3.0.2",
+    "react-lazy-load-image-component": "^1.6.0",
+    "react-range-slider-input": "^3.0.7",
+    "react-router-dom": "^6.16.0",
+    "react-scripts": "^5.0.1",
+    "react-slick": "^0.29.0",
+    "reactjs-image-zoom": "^1.0.8",
+    "request": "^2.88.2",
+    "rn-range-slider": "^2.2.2",
+    "sqlite3": "^5.1.7",
+    "stripe": "^20.0.0",
+    "styled-components": "^5.3.11",
+    "uuid": "^13.0.0",
+    "validator": "^13.15.23",
+    "web-vitals": "^2.1.4",
+    "web3": "^4.16.0"
+  },
+  "scripts": {
+    "start": "concurrently \"set PORT=3006 && react-scripts start \" \"set PORT=5000 && node server/index.js\"",
+    "build": "concurrently \"react-scripts build \" \"node server/index.js\"",
+    "test": "concurrently \"react-scripts test \" \" nodemon server/index.js\"",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
